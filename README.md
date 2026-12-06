@@ -228,16 +228,14 @@ Keep refining.</code></pre>
 
 <sub>06 / SAY HELLO</sub>
 
-Want to talk projects, ideas, or the web? My inbox is one click away.
-
 <div align="center">
-  <a href="https://portfolio-website-omega-drab.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/soumyajit-manna-731372270">LinkedIn</a> ·
-  <a href="https://twitter.com/Mindwrap_Error">X / Twitter</a> ·
-  <a href="https://github.com/soumyajit-manna">GitHub</a>
-</div>
-
-<div align="center">
+  <img src="./assets/contact-panel.svg" alt="Good ideas start with a conversation — based in Haldia, West Bengal" width="100%" />
   <br />
-  <sub>Thanks for stopping by — have a great day! ✨</sub>
+  <br />
+  <a href="https://portfolio-website-omega-drab.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-56F0C2?style=for-the-badge&logo=vercel&logoColor=10182A" alt="Explore portfolio" /></a>
+  <a href="https://www.linkedin.com/in/soumyajit-manna-731372270"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://twitter.com/Mindwrap_Error"><img src="https://img.shields.io/badge/X-FOLLOW-111111?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
+  <a href="https://github.com/soumyajit-manna"><img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <br /><br />
+  <sub>Thanks for stopping by. Pick a channel and say hello. ✨</sub>
 </div>
