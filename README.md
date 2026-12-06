@@ -56,37 +56,51 @@ Keep refining.</code></pre>
 
 <sub>02 / TOOLS I REACH FOR</sub>
 
-<table>
+<div align="center">
+  <code>INTERFACE</code> ─── <code>APPLICATION</code> ─── <code>DATA</code> ─── <code>DELIVERY</code>
+</div>
+
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <strong>01 &nbsp; FRONTEND</strong><br /><br />
-      <kbd>React.js</kbd> <kbd>Vite</kbd> <kbd>React Router</kbd> <kbd>Context API</kbd><br />
-      <kbd>Tailwind CSS</kbd> <kbd>Bootstrap</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>Axios</kbd>
+    <td width="33%" valign="top">
+      <sub>01 / CLIENT SIDE</sub><br /><br />
+      <strong>Frontend</strong><br />
+      React.js · Vite · React Router · Context API<br />
+      Tailwind CSS · Bootstrap · HTML5 · CSS3 · Axios
     </td>
-    <td width="50%" valign="top">
-      <strong>02 &nbsp; BACKEND</strong><br /><br />
-      <kbd>Node.js</kbd> <kbd>Express.js</kbd> <kbd>REST APIs</kbd><br />
-      <kbd>JWT</kbd> <kbd>bcrypt</kbd> <kbd>Multer</kbd> <kbd>Razorpay</kbd> <kbd>Stripe</kbd> <kbd>EmailJS</kbd>
+    <td width="33%" valign="top">
+      <sub>02 / SERVER SIDE</sub><br /><br />
+      <strong>Backend + security</strong><br />
+      Node.js · Express.js · REST APIs<br />
+      JWT · bcrypt · Multer
+    </td>
+    <td width="34%" valign="top">
+      <sub>03 / DATA + INTEGRATIONS</sub><br /><br />
+      <strong>Persistence + payments</strong><br />
+      MongoDB · Mongoose · SQL<br />
+      Razorpay · Stripe · EmailJS
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong>03 &nbsp; DATA + LANGUAGES</strong><br /><br />
-      <kbd>MongoDB</kbd> <kbd>Mongoose</kbd> <kbd>SQL</kbd><br />
-      <kbd>JavaScript (ES6+)</kbd> <kbd>Java</kbd>
+    <td width="33%" valign="top">
+      <sub>04 / LANGUAGES + PRACTICE</sub><br /><br />
+      <strong>How I build</strong><br />
+      JavaScript (ES6+) · Java<br />
+      Authentication &amp; Authorization<br />
+      Role-Based Access Control<br />
+      Payment Integration · Responsive UI
     </td>
-    <td width="50%" valign="top">
-      <strong>04 &nbsp; ENGINEERING</strong><br /><br />
-      <kbd>Authentication &amp; Authorization</kbd><br />
-      <kbd>Role-Based Access Control</kbd> <kbd>Payment Integration</kbd><br />
-      <kbd>Responsive UI</kbd>
+    <td width="33%" valign="top">
+      <sub>05 / SHIP + HOST</sub><br /><br />
+      <strong>Delivery</strong><br />
+      Git &amp; GitHub · Cloudinary<br />
+      Vercel · Render
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>05 &nbsp; TOOLBOX</strong><br /><br />
-      <kbd>Git &amp; GitHub</kbd> <kbd>Cloudinary</kbd> <kbd>Vercel</kbd> <kbd>Render</kbd>
-      <kbd>npm</kbd> <kbd>ESLint</kbd> <kbd>Postman</kbd> <kbd>Thunder Client</kbd> <kbd>Hoppscotch</kbd>
+    <td width="34%" valign="top">
+      <sub>06 / DAILY TOOLING</sub><br /><br />
+      <strong>Build + debug</strong><br />
+      npm · ESLint · Postman<br />
+      Thunder Client · Hoppscotch
     </td>
   </tr>
 </table>
