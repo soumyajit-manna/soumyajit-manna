@@ -214,10 +214,23 @@ Keep refining.</code></pre>
 <sub>05 / CONSISTENCY OVER PERFECTION</sub>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=soumyajit-manna&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats for Soumyajit Manna" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyajit-manna&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soumyajit-manna&theme=radical" alt="GitHub contribution history, public repositories and profile details" width="100%" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=soumyajit-manna&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajit-manna&amp;theme=radical" alt="Total stars, commits, pull requests, issues and repositories contributed to" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=soumyajit-manna&amp;theme=radical" alt="Languages ranked by commit activity" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=soumyajit-manna&amp;theme=radical&amp;hide_total_contributions=true&amp;hide_border=true" alt="Current and longest GitHub contribution streak" />
 </div>
 
 ## Find me
