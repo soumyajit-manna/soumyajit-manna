@@ -57,50 +57,75 @@ Keep refining.</code></pre>
 <sub>02 / TOOLS I REACH FOR</sub>
 
 <div align="center">
-  <code>INTERFACE</code> ─── <code>APPLICATION</code> ─── <code>DATA</code> ─── <code>DELIVERY</code>
+  <img src="https://img.shields.io/badge/01-INTERFACE-56F0C2?style=flat-square&labelColor=10182A" alt="01 Interface" />
+  <img src="https://img.shields.io/badge/02-APPLICATION-73B7FF?style=flat-square&labelColor=10182A" alt="02 Application" />
+  <img src="https://img.shields.io/badge/03-DATA-C792EA?style=flat-square&labelColor=10182A" alt="03 Data" />
+  <img src="https://img.shields.io/badge/04-DELIVERY-FFD166?style=flat-square&labelColor=10182A" alt="04 Delivery" />
 </div>
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <sub>01 / CLIENT SIDE</sub><br /><br />
-      <strong>Frontend</strong><br />
-      React.js · Vite · React Router · Context API<br />
-      Tailwind CSS · Bootstrap · HTML5 · CSS3 · Axios
+      <strong>Frontend</strong><br /><br />
+      <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFD62E" alt="Vite" />
+      <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
+      <img src="https://img.shields.io/badge/Context_API-149ECA?style=flat-square&logo=react&logoColor=white" alt="Context API" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <sub>02 / SERVER SIDE</sub><br /><br />
-      <strong>Backend + security</strong><br />
-      Node.js · Express.js · REST APIs<br />
-      JWT · bcrypt · Multer
+      <strong>Backend + security</strong><br /><br />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+      <img src="https://img.shields.io/badge/REST_APIs-85EA2D?style=flat-square&logo=swagger&logoColor=10182A" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/JWT-8A2BE2?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/%F0%9F%94%90_bcrypt-4B6B4B?style=flat-square" alt="bcrypt" />
+      <img src="https://img.shields.io/badge/Multer-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Multer" />
     </td>
-    <td width="34%" valign="top">
+    <td width="34%" valign="top" align="center">
       <sub>03 / DATA + INTEGRATIONS</sub><br /><br />
-      <strong>Persistence + payments</strong><br />
-      MongoDB · Mongoose · SQL<br />
-      Razorpay · Stripe · EmailJS
+      <strong>Persistence + payments</strong><br /><br />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongodb&logoColor=white" alt="Mongoose" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay" />
+      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+      <img src="https://img.shields.io/badge/%F0%9F%93%A7_EmailJS-EA4335?style=flat-square" alt="EmailJS" />
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <sub>04 / LANGUAGES + PRACTICE</sub><br /><br />
-      <strong>How I build</strong><br />
-      JavaScript (ES6+) · Java<br />
-      Authentication &amp; Authorization<br />
-      Role-Based Access Control<br />
-      Payment Integration · Responsive UI
+      <strong>Languages + engineering</strong><br /><br />
+      <img src="https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=10182A" alt="JavaScript ES6+" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/%F0%9F%94%92_Authentication_%26_Authorization-EB5424?style=flat-square" alt="Authentication and Authorization" />
+      <img src="https://img.shields.io/badge/%F0%9F%94%91_Role_Based_Access_Control-4B32C3?style=flat-square" alt="Role-Based Access Control" />
+      <img src="https://img.shields.io/badge/Payment_Integration-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Payment Integration" />
+      <img src="https://img.shields.io/badge/Responsive_UI-1572B6?style=flat-square&logo=css3&logoColor=white" alt="Responsive UI" />
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <sub>05 / SHIP + HOST</sub><br /><br />
-      <strong>Delivery</strong><br />
-      Git &amp; GitHub · Cloudinary<br />
-      Vercel · Render
+      <strong>Delivery + hosting</strong><br /><br />
+      <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub" />
+      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=10182A" alt="Render" />
     </td>
-    <td width="34%" valign="top">
+    <td width="34%" valign="top" align="center">
       <sub>06 / DAILY TOOLING</sub><br /><br />
-      <strong>Build + debug</strong><br />
-      npm · ESLint · Postman<br />
-      Thunder Client · Hoppscotch
+      <strong>Build + debug</strong><br /><br />
+      <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+      <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+      <img src="https://img.shields.io/badge/%E2%9A%A1_Thunder_Client-6C5CE7?style=flat-square" alt="Thunder Client" />
+      <img src="https://img.shields.io/badge/Hoppscotch-FF6C37?style=flat-square&logo=hoppscotch&logoColor=white" alt="Hoppscotch" />
     </td>
   </tr>
 </table>
