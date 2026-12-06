@@ -32,8 +32,15 @@ I'm **Soumyajit Manna**, a full-stack developer from **Haldia, West Bengal, Indi
 ## ⚙ Toolkit
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,java,html,css,git,github,vscode&theme=dark" alt="React, Node.js, Express, MongoDB, JavaScript, Java, HTML, CSS, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=react,vite,reactrouter,tailwind,bootstrap,html,css,nodejs,express,mongodb,js,java,git,github,cloudinary,vercel,render,npm,postman&theme=dark" alt="React, Vite, React Router, Tailwind CSS, Bootstrap, HTML, CSS, Node.js, Express, MongoDB, JavaScript, Java, Git, GitHub, Cloudinary, Vercel, Render, npm and Postman" />
 </div>
+
+**Frontend** · React.js · Vite · React Router · Context API · Tailwind CSS · Bootstrap · HTML5 · CSS3 · Axios  
+**Backend** · Node.js · Express.js · REST APIs · JWT · bcrypt · Multer · Razorpay · Stripe · EmailJS  
+**Database** · MongoDB · Mongoose · SQL  
+**Languages** · JavaScript (ES6+) · Java  
+**Concepts** · Authentication & Authorization · Role-Based Access Control · Payment Integration · Responsive UI  
+**Tools & Platforms** · Git & GitHub · Cloudinary · Vercel · Render · npm · ESLint · Postman · Thunder Client · Hoppscotch
 
 ## ✨ Featured work
 
