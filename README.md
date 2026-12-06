@@ -23,12 +23,34 @@
 
 <sub>01 / THE PERSON BEHIND THE BUILDS</sub>
 
-I'm **Soumyajit Manna**, a full-stack developer from **Haldia, West Bengal, India**. I enjoy shaping complete web experiences—from thoughtful interfaces to dependable APIs and data.
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>From the first pixel to the final API response.</h3>
+      <p>I'm <strong>Soumyajit Manna</strong>, a full-stack developer based in <strong>Haldia, West Bengal</strong>. I bring interface, backend and data together to make responsive web products feel like one coherent experience.</p>
+      <p>My projects move between <strong>food ordering</strong>, <strong>healthcare</strong>, <strong>e-commerce</strong> and <strong>motion-led interfaces</strong>—different problems, same curiosity about how the whole thing works.</p>
+    </td>
+    <td width="42%" valign="top">
+      <pre><code>$ whoami
+Soumyajit Manna
+Full-stack developer
+Haldia, West Bengal, India
 
-> **My kind of build:** polished on the outside, considered on the inside.
+$ working_with
+React → Node.js → Express → MongoDB
 
-**Currently exploring** — full-stack product development with the MERN ecosystem.  
-**Outside the code** — refining ideas, learning tools, and turning concepts into working projects.
+$ mindset
+Plan thoughtfully. Build end-to-end.
+Keep refining.</code></pre>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>How I like to build</strong></summary>
+  <br />
+  Start with the problem, make the experience clear, connect the pieces end-to-end, then keep polishing the details.
+</details>
 
 ## Stack
 
