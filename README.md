@@ -21,36 +21,34 @@
 
 ## About
 
-<sub>01 / THE PERSON BEHIND THE BUILDS</sub>
+<sub>01 / WHO I AM · WHAT I BUILD</sub>
 
-<table>
+<div align="center">
+  <img src="https://img.shields.io/badge/FULL--STACK_DEVELOPER-56F0C2?style=for-the-badge&labelColor=10182A" alt="Full-stack developer" />
+  <img src="https://img.shields.io/badge/MERN_BUILDER-73B7FF?style=for-the-badge&labelColor=10182A" alt="MERN stack developer" />
+  <img src="https://img.shields.io/badge/HALDIA%2C_INDIA-C792EA?style=for-the-badge&labelColor=10182A" alt="Based in Haldia, India" />
+</div>
+
+<table width="100%">
   <tr>
     <td width="58%" valign="top">
       <h3>From the first pixel to the final API response.</h3>
-      <p>I'm <strong>Soumyajit Manna</strong>, a full-stack developer based in <strong>Haldia, West Bengal</strong>. I bring interface, backend and data together to make responsive web products feel like one coherent experience.</p>
-      <p>My projects move between <strong>food ordering</strong>, <strong>healthcare</strong>, <strong>e-commerce</strong> and <strong>motion-led interfaces</strong>—different problems, same curiosity about how the whole thing works.</p>
+      <p>I'm <strong>Soumyajit Manna</strong>, a full-stack developer building responsive web products with React, Node.js, Express and MongoDB. I like connecting thoughtful interfaces, useful features and dependable data into one complete experience.</p>
+      <details>
+        <summary><strong>My build philosophy</strong></summary>
+        <br />
+        Start with the problem. Make the experience clear. Connect the pieces end-to-end. Polish the details.
+      </details>
     </td>
-    <td width="42%" valign="top">
-      <pre><code>$ whoami
-Soumyajit Manna
-Full-stack developer
-Haldia, West Bengal, India
-
-$ working_with
-React → Node.js → Express → MongoDB
-
-$ mindset
-Plan thoughtfully. Build end-to-end.
-Keep refining.</code></pre>
+    <td width="42%" valign="top" align="center">
+      <sub>PROJECT WORLDS I'VE EXPLORED</sub><br /><br />
+      <a href="https://github.com/soumyajit-manna/Plateful"><img src="https://img.shields.io/badge/FOOD_TECH-FFB45F?style=for-the-badge&labelColor=241124" alt="Food tech — Plateful" /></a><br />
+      <a href="https://github.com/soumyajit-manna/PulseHub"><img src="https://img.shields.io/badge/HEALTH_TECH-69F0D0?style=for-the-badge&labelColor=071B2D" alt="Health tech — PulseHub" /></a><br />
+      <a href="https://github.com/soumyajit-manna/Forever"><img src="https://img.shields.io/badge/COMMERCE-F4A8CD?style=for-the-badge&labelColor=18142E" alt="Commerce — Forever" /></a><br />
+      <a href="https://github.com/soumyajit-manna/Tech-and-Kit"><img src="https://img.shields.io/badge/BUSINESS_WEB-83C9FF?style=for-the-badge&labelColor=0A1426" alt="Business website — Tech and Kit" /></a>
     </td>
   </tr>
 </table>
-
-<details>
-  <summary><strong>How I like to build</strong></summary>
-  <br />
-  Start with the problem, make the experience clear, connect the pieces end-to-end, then keep polishing the details.
-</details>
 
 ## Stack
 
