@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/profile-hero.svg" alt="Soumyajit Manna — Full-stack developer building thoughtful web experiences" width="100%" />
   <br />
-  <a href="https://portfolio-website-omega-drab.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-↗-56F0C2?style=flat-square&labelColor=10182A" alt="Visit portfolio" /></a>
+  <a href="http://soumyajit-tech-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-↗-56F0C2?style=flat-square&labelColor=10182A" alt="Visit portfolio" /></a>
   <a href="https://www.linkedin.com/in/soumyajit-manna-731372270"><img src="https://img.shields.io/badge/LINKEDIN-↗-73B7FF?style=flat-square&labelColor=10182A" alt="LinkedIn" /></a>
   <a href="https://github.com/soumyajit-manna"><img src="https://img.shields.io/badge/GITHUB-↗-C5D0E5?style=flat-square&labelColor=10182A" alt="GitHub profile" /></a>
 </div>
@@ -34,11 +34,6 @@
     <td width="58%" valign="top">
       <h3>From the first pixel to the final API response.</h3>
       <p>I'm <strong>Soumyajit Manna</strong>, a full-stack developer building responsive web products with React, Node.js, Express and MongoDB. I like connecting thoughtful interfaces, useful features and dependable data into one complete experience.</p>
-      <details>
-        <summary><strong>My build philosophy</strong></summary>
-        <br />
-        Start with the problem. Make the experience clear. Connect the pieces end-to-end. Polish the details.
-      </details>
     </td>
     <td width="42%" valign="top" align="center">
       <sub>PROJECT WORLDS I'VE EXPLORED</sub><br /><br />
@@ -230,7 +225,7 @@
   <img src="./assets/contact-panel.svg" alt="Good ideas start with a conversation — based in Haldia, West Bengal" width="100%" />
   <br />
   <br />
-  <a href="https://portfolio-website-omega-drab.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-56F0C2?style=for-the-badge&logo=vercel&logoColor=10182A" alt="Explore portfolio" /></a>
+  <a href="http://soumyajit-tech-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-56F0C2?style=for-the-badge&logo=vercel&logoColor=10182A" alt="Explore portfolio" /></a>
   <a href="https://www.linkedin.com/in/soumyajit-manna-731372270"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://twitter.com/Mindwrap_Error"><img src="https://img.shields.io/badge/X-FOLLOW-111111?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
   <a href="https://github.com/soumyajit-manna"><img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
