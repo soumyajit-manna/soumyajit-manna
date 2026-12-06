@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241124"/>
+      <stop offset=".58" stop-color="#542038"/>
+      <stop offset="1" stop-color="#8A3B35"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="820" y1="80" x2="1030" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8E9"/>
+      <stop offset="1" stop-color="#F6D7B3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 164 -230 0 980 179)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB45F" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#FFB45F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#FFF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <ellipse cx="966" cy="180" rx="230" ry="164" fill="url(#glow)"/>
+  <rect x="22" y="22" width="1156" height="316" rx="20" stroke="#FFE4CE" stroke-opacity=".2"/>
+  <text x="66" y="82" fill="#FFC778" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">01  /  FOOD TECH</text>
+  <text x="62" y="163" fill="#FFF8F3" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700">Plateful</text>
+  <rect x="66" y="186" width="76" height="4" rx="2" fill="#FFB45F"/>
+  <text x="66" y="226" fill="#F6D7D1" font-family="Arial, Helvetica, sans-serif" font-size="19">A full-stack home for good food.</text>
+  <text x="66" y="282" fill="#FFD4A0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5">ORDER  ·  DISCOVER  ·  ENJOY</text>
+  <circle cx="922" cy="180" r="116" fill="#6C302B" fill-opacity=".72"/>
+  <circle cx="922" cy="172" r="102" fill="url(#plate)"/>
+  <circle cx="922" cy="172" r="76" stroke="#DA9A68" stroke-opacity=".7" stroke-width="3"/>
+  <circle cx="901" cy="158" r="25" fill="#E95B42"/>
+  <circle cx="954" cy="190" r="22" fill="#F5A33B"/>
+  <path d="M886 204c18-29 34-28 47-8 13-27 30-28 46-9" stroke="#4F9B62" stroke-width="12" stroke-linecap="round"/>
+  <path d="M905 136c-8-22 8-32 19-16 11-16 27-6 19 16" fill="#F28C57"/>
+  <circle cx="1003" cy="86" r="7" fill="#FFD166"/>
+  <circle cx="1043" cy="238" r="5" fill="#56F0C2"/>
+</svg>

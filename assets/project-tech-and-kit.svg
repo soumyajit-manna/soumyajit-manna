@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1426"/>
+      <stop offset=".55" stop-color="#12345A"/>
+      <stop offset="1" stop-color="#155E75"/>
+    </linearGradient>
+    <linearGradient id="led" x1="838" y1="99" x2="1077" y2="281" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78F5E7"/>
+      <stop offset=".5" stop-color="#83C9FF"/>
+      <stop offset="1" stop-color="#F8D477"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-212 128 -112 -185 1051 160)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28C9E8" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#28C9E8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" stroke="#B4E7FF" stroke-opacity=".075"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <ellipse cx="989" cy="180" rx="212" ry="150" fill="url(#glow)"/>
+  <rect x="22" y="22" width="1156" height="316" rx="20" stroke="#B7E9FF" stroke-opacity=".22"/>
+  <text x="66" y="82" fill="#78F5E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">04  /  BUSINESS WEB</text>
+  <text x="62" y="155" fill="#F3FBFF" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700">Tech &amp; Kit</text>
+  <rect x="66" y="181" width="76" height="4" rx="2" fill="#78F5E7"/>
+  <text x="66" y="221" fill="#C4DFEF" font-family="Arial, Helvetica, sans-serif" font-size="18">Electronics, components, and LED signage.</text>
+  <text x="66" y="278" fill="#83C9FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5">SHOWCASE  ·  CATALOG  ·  CONNECT</text>
+  <path d="M829 116h70v37h54V99h78v57h62" stroke="url(#led)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M829 229h62v-42h74v63h64v-34h64" stroke="url(#led)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="886" y="161" width="128" height="46" rx="12" fill="#0B1C32" stroke="#83C9FF" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="905" cy="184" r="6" fill="#78F5E7"/>
+  <circle cx="929" cy="184" r="6" fill="#83C9FF"/>
+  <circle cx="953" cy="184" r="6" fill="#F8D477"/>
+  <circle cx="977" cy="184" r="6" fill="#F28DB2"/>
+  <circle cx="1061" cy="97" r="6" fill="#F8D477"/>
+  <circle cx="1080" cy="271" r="5" fill="#78F5E7"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="36" y1="0" x2="1118" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18142E"/>
+      <stop offset=".56" stop-color="#432553"/>
+      <stop offset="1" stop-color="#8D4266"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="850" y1="117" x2="1048" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBCB95"/>
+      <stop offset="1" stop-color="#E58A92"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-206 139 -129 -191 1018 151)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4A8CD" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#F4A8CD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFF" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#dots)"/>
+  <ellipse cx="987" cy="176" rx="208" ry="151" fill="url(#glow)"/>
+  <rect x="22" y="22" width="1156" height="316" rx="20" stroke="#F7D8EC" stroke-opacity=".2"/>
+  <text x="66" y="82" fill="#F4A8CD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">02  /  COMMERCE</text>
+  <text x="62" y="163" fill="#FFF7FC" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700">FOREVER</text>
+  <rect x="66" y="186" width="76" height="4" rx="2" fill="#F4A8CD"/>
+  <text x="66" y="226" fill="#EBD9F1" font-family="Arial, Helvetica, sans-serif" font-size="19">Style, storefront, and everything behind it.</text>
+  <text x="66" y="282" fill="#F4A8CD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5">SHOP  ·  MANAGE  ·  SCALE</text>
+  <path d="M866 142h170l-14 145H880l-14-145Z" fill="url(#bag)" stroke="#FFE5D4" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M906 148v-28c0-25 16-42 45-42s45 17 45 42v28" stroke="#F4A8CD" stroke-width="10" stroke-linecap="round"/>
+  <path d="M940 189h22l14 17-25 30-25-30 14-17Z" fill="#8D4266" fill-opacity=".88"/>
+  <path d="M951 191v42" stroke="#FFEAD9" stroke-width="3"/>
+  <circle cx="1061" cy="103" r="8" fill="#FBCB95"/>
+  <circle cx="1080" cy="250" r="5" fill="#56F0C2"/>
+</svg>
