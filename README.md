@@ -11,12 +11,12 @@
 <div align="center">
   <code>DESIGN MINDFUL</code> &nbsp; <code>API CURIOUS</code> &nbsp; <code>ALWAYS ITERATING</code>
   <br /><br />
-  <a href="#about">01 / ABOUT</a> &nbsp;·&nbsp;
-  <a href="#stack">02 / STACK</a> &nbsp;·&nbsp;
-  <a href="#selected-work">03 / SELECTED WORK</a> &nbsp;·&nbsp;
-  <a href="#more-experiments">04 / ARCHIVE</a> &nbsp;·&nbsp;
-  <a href="#github-activity">05 / ACTIVITY</a> &nbsp;·&nbsp;
-  <a href="#find-me">06 / CONTACT</a>
+  <a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-56F0C2?style=for-the-badge&labelColor=10182A" alt="Jump to About" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/02_STACK-73B7FF?style=for-the-badge&labelColor=10182A" alt="Jump to Stack" /></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/03_WORK-C792EA?style=for-the-badge&labelColor=10182A" alt="Jump to Selected Work" /></a>
+  <a href="#more-experiments"><img src="https://img.shields.io/badge/04_ARCHIVE-FFB45F?style=for-the-badge&labelColor=10182A" alt="Jump to Archive" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/05_ACTIVITY-F4A8CD?style=for-the-badge&labelColor=10182A" alt="Jump to GitHub Activity" /></a>
+  <a href="#find-me"><img src="https://img.shields.io/badge/06_CONTACT-FFD166?style=for-the-badge&labelColor=10182A" alt="Jump to Contact" /></a>
 </div>
 
 ## About
