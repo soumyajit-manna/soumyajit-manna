@@ -149,7 +149,7 @@ Keep refining.</code></pre>
         <sub>01 / FOOD TECH · FULL STACK</sub>
         <h3><a href="https://github.com/soumyajit-manna/Plateful">Plateful ↗</a></h3>
         <p>Food ordering, admin operations and an Express API in one MongoDB-backed monorepo.</p>
-        <a href="https://plateful-food.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Plateful">SOURCE ↗</a>
+        <a href="https://plateful-food.vercel.app">LIVE DEMO ↗</a>
       </div>
     </td>
     <td width="50%" valign="top">
@@ -158,7 +158,7 @@ Keep refining.</code></pre>
         <sub>02 / COMMERCE · FULL STACK</sub>
         <h3><a href="https://github.com/soumyajit-manna/Forever">Forever ↗</a></h3>
         <p>A fashion storefront, store-admin experience and shared REST API.</p>
-        <a href="https://github.com/soumyajit-manna/Forever">SOURCE ↗</a>
+        <a href="https://wear-forever.vercel.app">LIVE DEMO ↗</a>
       </div>
     </td>
   </tr>
@@ -169,7 +169,7 @@ Keep refining.</code></pre>
         <sub>03 / HEALTH TECH · APPOINTMENTS</sub>
         <h3><a href="https://github.com/soumyajit-manna/PulseHub">PulseHub ↗</a></h3>
         <p>A doctor appointment platform for patients, doctors and administrators.</p>
-        <a href="https://github.com/soumyajit-manna/PulseHub">SOURCE ↗</a>
+        <a href="https://visitpulsehub.vercel.app">LIVE DEMO ↗</a>
       </div>
     </td>
     <td width="50%" valign="top">
@@ -178,7 +178,7 @@ Keep refining.</code></pre>
         <sub>04 / BUSINESS WEB · ELECTRONICS</sub>
         <h3><a href="https://github.com/soumyajit-manna/Tech-and-Kit">Tech &amp; Kit ↗</a></h3>
         <p>A responsive business website for electronics components and custom LED signage.</p>
-        <a href="https://github.com/soumyajit-manna/Tech-and-Kit">SOURCE ↗</a>
+        <a href="https://tech-and-kit.vercel.app">LIVE SITE ↗</a>
       </div>
     </td>
   </tr>
