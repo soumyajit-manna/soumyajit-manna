@@ -1,33 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#080D1A"/>
-      <stop offset=".55" stop-color="#11182B"/>
-      <stop offset="1" stop-color="#101226"/>
+      <stop stop-color="#170D2B"/>
+      <stop offset=".55" stop-color="#28133F"/>
+      <stop offset="1" stop-color="#0B3441"/>
     </linearGradient>
     <linearGradient id="accent" x1="57" y1="0" x2="652" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#56F0C2"/>
-      <stop offset="1" stop-color="#73B7FF"/>
+      <stop offset=".55" stop-color="#73B7FF"/>
+      <stop offset="1" stop-color="#C792EA"/>
     </linearGradient>
     <linearGradient id="glow" x1="1040" y1="27" x2="1163" y2="289" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#635BFF" stop-opacity=".5"/>
-      <stop offset="1" stop-color="#12D6B5" stop-opacity=".08"/>
+      <stop stop-color="#D946EF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#12D6B5" stop-opacity=".12"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" stroke="#90A4C8" stroke-opacity=".08"/>
-    </pattern>
+    <radialGradient id="aurora">
+      <stop stop-color="#A855F7" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
     <filter id="blur" x="836" y="-120" width="512" height="560" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
       <feGaussianBlur stdDeviation="58"/>
     </filter>
   </defs>
   <rect width="1200" height="340" rx="24" fill="url(#background)"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <ellipse cx="1092" cy="142" rx="155" ry="115" fill="url(#glow)" filter="url(#blur)"/>
+  <ellipse cx="1092" cy="142" rx="155" ry="115" fill="url(#glow)" filter="url(#blur)">
+    <animate attributeName="cx" values="1060;1120;1060" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="125;175;125" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="470" cy="350" rx="360" ry="170" fill="url(#aurora)">
+    <animate attributeName="cx" values="390;560;390" dur="18s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="350;300;350" dur="14s" repeatCount="indefinite"/>
+  </ellipse>
   <rect x="24" y="24" width="1152" height="292" rx="20" stroke="#B8C6E1" stroke-opacity=".14" stroke-width="1.5"/>
 
   <text x="64" y="77" fill="#75EBD0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">DEVELOPER PROFILE  /  2026</text>
   <text x="60" y="151" fill="#F4F7FF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Soumyajit Manna</text>
-  <rect x="64" y="178" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+  <rect x="64" y="178" width="76" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="width" values="76;112;76" dur="5s" repeatCount="indefinite"/>
+  </rect>
   <text x="64" y="214" fill="#DCE6F8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600">Full-stack developer</text>
   <text x="64" y="244" fill="#9EACC5" font-family="Arial, Helvetica, sans-serif" font-size="15">I turn ideas into thoughtful, end-to-end web experiences.</text>
   <text x="64" y="288" fill="#73B7FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.2">REACT  ·  NODE.JS  ·  EXPRESS  ·  MONGODB</text>
