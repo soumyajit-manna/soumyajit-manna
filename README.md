@@ -1,92 +1,129 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Soumyajit%20Manna&fontSize=46&fontColor=F8FAFC&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20Building%20for%20the%20web&descAlignY=58&descSize=16" alt="Soumyajit Manna — Full Stack Developer" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=22D3EE&center=true&vCenter=true&width=650&lines=Turning+ideas+into+useful+web+experiences;React+%2B+Node.js+%2B+Express+%2B+MongoDB;Always+building%2C+always+learning" alt="Typing introduction" />
-  </a>
-
-  <p>
-    <a href="https://portfolio-website-omega-drab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/soumyajit-manna-731372270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/soumyajit-manna"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
+  <img src="./assets/profile-hero.svg" alt="Soumyajit Manna — Full-stack developer building thoughtful web experiences" width="100%" />
+  <br />
+  <a href="https://portfolio-website-omega-drab.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-↗-56F0C2?style=flat-square&labelColor=10182A" alt="Visit portfolio" /></a>
+  <a href="https://www.linkedin.com/in/soumyajit-manna-731372270"><img src="https://img.shields.io/badge/LINKEDIN-↗-73B7FF?style=flat-square&labelColor=10182A" alt="LinkedIn" /></a>
+  <a href="https://github.com/soumyajit-manna"><img src="https://img.shields.io/badge/GITHUB-↗-C5D0E5?style=flat-square&labelColor=10182A" alt="GitHub profile" /></a>
 </div>
 
-## ✦ About me
-
-I'm **Soumyajit Manna**, a full-stack developer from **Haldia, West Bengal, India**. I build responsive web applications and enjoy taking ideas from the interface all the way through to the backend.
-
-- 💻 Focused on the **MERN stack**: React, Node.js, Express.js and MongoDB
-- 🧰 Also work with **JavaScript, Java, HTML and CSS**
-- 🌱 Currently building full-stack products and sharpening my craft
-- 🌐 Explore my work on my [portfolio](https://portfolio-website-omega-drab.vercel.app)
-
-## ⌘ Jump to
+<br />
 
 <div align="center">
-
-[About](#-about-me) · [Toolkit](#-toolkit) · [Featured work](#-featured-work) · [More projects](#-more-projects) · [GitHub stats](#-github-at-a-glance) · [Connect](#-lets-connect)
-
+  <code>DESIGN MINDFUL</code> &nbsp; <code>API CURIOUS</code> &nbsp; <code>ALWAYS ITERATING</code>
+  <br /><br />
+  <a href="#about">01 / ABOUT</a> &nbsp;·&nbsp;
+  <a href="#stack">02 / STACK</a> &nbsp;·&nbsp;
+  <a href="#selected-work">03 / SELECTED WORK</a> &nbsp;·&nbsp;
+  <a href="#more-experiments">04 / ARCHIVE</a> &nbsp;·&nbsp;
+  <a href="#github-activity">05 / ACTIVITY</a> &nbsp;·&nbsp;
+  <a href="#find-me">06 / CONTACT</a>
 </div>
 
-## ⚙ Toolkit
+## About
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,reactrouter,tailwind,bootstrap,html,css,nodejs,express,mongodb,js,java,git,github,cloudinary,vercel,render,npm,postman&theme=dark" alt="React, Vite, React Router, Tailwind CSS, Bootstrap, HTML, CSS, Node.js, Express, MongoDB, JavaScript, Java, Git, GitHub, Cloudinary, Vercel, Render, npm and Postman" />
-</div>
+<sub>01 / THE PERSON BEHIND THE BUILDS</sub>
 
-**Frontend** · React.js · Vite · React Router · Context API · Tailwind CSS · Bootstrap · HTML5 · CSS3 · Axios  
-**Backend** · Node.js · Express.js · REST APIs · JWT · bcrypt · Multer · Razorpay · Stripe · EmailJS  
-**Database** · MongoDB · Mongoose · SQL  
-**Languages** · JavaScript (ES6+) · Java  
-**Concepts** · Authentication & Authorization · Role-Based Access Control · Payment Integration · Responsive UI  
-**Tools & Platforms** · Git & GitHub · Cloudinary · Vercel · Render · npm · ESLint · Postman · Thunder Client · Hoppscotch
+I'm **Soumyajit Manna**, a full-stack developer from **Haldia, West Bengal, India**. I enjoy shaping complete web experiences—from thoughtful interfaces to dependable APIs and data.
 
-## ✨ Featured work
+> **My kind of build:** polished on the outside, considered on the inside.
+
+**Currently exploring** — full-stack product development with the MERN ecosystem.  
+**Outside the code** — refining ideas, learning tools, and turning concepts into working projects.
+
+## Stack
+
+<sub>02 / TOOLS I REACH FOR</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/Plateful">🍽️ Plateful</a></h3>
-      <p>A food-ordering monorepo with a customer website, admin dashboard and Express API backed by MongoDB.</p>
-      <sub>JavaScript · MongoDB · Express</sub>
+      <strong>01 &nbsp; FRONTEND</strong><br /><br />
+      <kbd>React.js</kbd> <kbd>Vite</kbd> <kbd>React Router</kbd> <kbd>Context API</kbd><br />
+      <kbd>Tailwind CSS</kbd> <kbd>Bootstrap</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>Axios</kbd>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/PulseHub">🩺 PulseHub</a></h3>
-      <p>A full-stack doctor appointment platform for patients, doctors and administrators.</p>
-      <sub>JavaScript · Full Stack</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/Forever">🛍️ Forever</a></h3>
-      <p>A fashion e-commerce project with a customer storefront, store-admin app and shared REST API.</p>
-      <sub>JavaScript · E-commerce</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/Gamingverse">🎮 Gamingverse</a></h3>
-      <p>An immersive gaming showcase with scroll-triggered motion, an interactive product grid and 3D-style effects.</p>
-      <sub>React · Vite · Tailwind CSS · GSAP</sub>
+      <strong>02 &nbsp; BACKEND</strong><br /><br />
+      <kbd>Node.js</kbd> <kbd>Express.js</kbd> <kbd>REST APIs</kbd><br />
+      <kbd>JWT</kbd> <kbd>bcrypt</kbd> <kbd>Multer</kbd> <kbd>Razorpay</kbd> <kbd>Stripe</kbd> <kbd>EmailJS</kbd>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/Spylt-inspired">🥤 Spylt-inspired</a></h3>
-      <p>An animated retail landing-page concept exploring bold visuals and interactive product storytelling.</p>
-      <sub>React · GSAP · Tailwind CSS</sub>
+      <strong>03 &nbsp; DATA + LANGUAGES</strong><br /><br />
+      <kbd>MongoDB</kbd> <kbd>Mongoose</kbd> <kbd>SQL</kbd><br />
+      <kbd>JavaScript (ES6+)</kbd> <kbd>Java</kbd>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/soumyajit-manna/Portfolio">🌐 Portfolio</a></h3>
-      <p>A responsive portfolio showcasing selected projects, skills, education and contact links.</p>
-      <sub>HTML · Portfolio</sub>
+      <strong>04 &nbsp; ENGINEERING</strong><br /><br />
+      <kbd>Authentication &amp; Authorization</kbd><br />
+      <kbd>Role-Based Access Control</kbd> <kbd>Payment Integration</kbd><br />
+      <kbd>Responsive UI</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>05 &nbsp; TOOLBOX</strong><br /><br />
+      <kbd>Git &amp; GitHub</kbd> <kbd>Cloudinary</kbd> <kbd>Vercel</kbd> <kbd>Render</kbd>
+      <kbd>npm</kbd> <kbd>ESLint</kbd> <kbd>Postman</kbd> <kbd>Thunder Client</kbd> <kbd>Hoppscotch</kbd>
     </td>
   </tr>
 </table>
 
-## 🗂 More projects
+## Selected work
+
+<sub>03 / A FEW THINGS I'VE BUILT</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 &nbsp; / &nbsp; FOOD + FULL STACK</sub>
+      <h3>🍽️ <a href="https://github.com/soumyajit-manna/Plateful">Plateful</a></h3>
+      <p>Food ordering, admin operations and an Express API come together in one MongoDB-backed monorepo.</p>
+      <a href="https://plateful-food.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Plateful">SOURCE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 &nbsp; / &nbsp; HEALTH TECH</sub>
+      <h3>🩺 <a href="https://github.com/soumyajit-manna/PulseHub">PulseHub</a></h3>
+      <p>A doctor appointment platform built around patient bookings and dedicated doctor/admin workflows.</p>
+      <a href="https://github.com/soumyajit-manna/PulseHub">EXPLORE SOURCE ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 &nbsp; / &nbsp; COMMERCE</sub>
+      <h3>🛍️ <a href="https://github.com/soumyajit-manna/Forever">Forever</a></h3>
+      <p>A fashion storefront, store-admin experience and shared REST API, designed as a full-stack project.</p>
+      <a href="https://github.com/soumyajit-manna/Forever">EXPLORE SOURCE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 &nbsp; / &nbsp; INTERACTION + MOTION</sub>
+      <h3>🎮 <a href="https://github.com/soumyajit-manna/Gamingverse">Gamingverse</a></h3>
+      <p>A cinematic gaming showcase with a reactive product grid, scroll-triggered transitions and 3D-style visuals.</p>
+      <a href="https://gamingverse-frontend.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Gamingverse">SOURCE ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>05 &nbsp; / &nbsp; CREATIVE FRONTEND</sub>
+      <h3>🥤 <a href="https://github.com/soumyajit-manna/Spylt-inspired">Spylt-inspired</a></h3>
+      <p>A product-site concept using bold art direction, animation and interactive retail patterns.</p>
+      <a href="https://spylt-inspired.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Spylt-inspired">SOURCE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>06 &nbsp; / &nbsp; PERSONAL BRAND</sub>
+      <h3>🌐 <a href="https://github.com/soumyajit-manna/Portfolio">Portfolio</a></h3>
+      <p>A responsive home for selected projects, skills, education and ways to get in touch.</p>
+      <a href="https://portfolio-website-omega-drab.vercel.app">LIVE SITE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Portfolio">SOURCE ↗</a>
+    </td>
+  </tr>
+</table>
+
+## More experiments
+
+<sub>04 / SMALLER BUILDS + EARLIER EXPERIMENTS</sub>
 
 <details>
-  <summary>Explore more of my public repositories</summary>
+  <summary><strong>Open the archive — 9 more public projects</strong></summary>
 
   <br />
 
@@ -104,20 +141,22 @@ I'm **Soumyajit Manna**, a full-stack developer from **Haldia, West Bengal, Indi
 
 </details>
 
-## 📊 GitHub at a glance
+## GitHub activity
+
+<sub>05 / CONSISTENCY OVER PERFECTION</sub>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=soumyajit-manna&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats for Soumyajit Manna" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyajit-manna&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=soumyajit-manna&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=soumyajit-manna&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </div>
 
-## 🤝 Let's connect
+## Find me
 
-Have an idea, a project to collaborate on, or just want to say hi? Find me here:
+<sub>06 / SAY HELLO</sub>
+
+Want to talk projects, ideas, or the web? My inbox is one click away.
 
 <div align="center">
   <a href="https://portfolio-website-omega-drab.vercel.app">Portfolio</a> ·
