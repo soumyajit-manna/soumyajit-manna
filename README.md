@@ -11,12 +11,12 @@
 <div align="center">
   <code>DESIGN MINDFUL</code> &nbsp; <code>API CURIOUS</code> &nbsp; <code>ALWAYS ITERATING</code>
   <br /><br />
-  <a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-56F0C2?style=for-the-badge&labelColor=10182A" alt="Jump to About" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/02_STACK-73B7FF?style=for-the-badge&labelColor=10182A" alt="Jump to Stack" /></a>
-  <a href="#selected-work"><img src="https://img.shields.io/badge/03_WORK-C792EA?style=for-the-badge&labelColor=10182A" alt="Jump to Selected Work" /></a>
-  <a href="#more-experiments"><img src="https://img.shields.io/badge/04_ARCHIVE-FFB45F?style=for-the-badge&labelColor=10182A" alt="Jump to Archive" /></a>
-  <a href="#github-activity"><img src="https://img.shields.io/badge/05_ACTIVITY-F4A8CD?style=for-the-badge&labelColor=10182A" alt="Jump to GitHub Activity" /></a>
-  <a href="#find-me"><img src="https://img.shields.io/badge/06_CONTACT-FFD166?style=for-the-badge&labelColor=10182A" alt="Jump to Contact" /></a>
+  <a href="#about"><img src="https://img.shields.io/badge/01-ABOUT-56F0C2?style=flat-square&labelColor=10182A" alt="About" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/02-STACK-73B7FF?style=flat-square&labelColor=10182A" alt="Stack" /></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/03-SELECTED_WORK-C792EA?style=flat-square&labelColor=10182A" alt="Selected work" /></a>
+  <a href="#more-experiments"><img src="https://img.shields.io/badge/04-ARCHIVE-FFD166?style=flat-square&labelColor=10182A" alt="Project archive" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/05-ACTIVITY-FF8FAB?style=flat-square&labelColor=10182A" alt="GitHub activity" /></a>
+  <a href="#find-me"><img src="https://img.shields.io/badge/06-CONTACT-83C9FF?style=flat-square&labelColor=10182A" alt="Contact" /></a>
 </div>
 
 ## About
@@ -186,19 +186,19 @@
 
   <br />
 
-  | Project | What it is |
-  | --- | --- |
-  | [Gamingverse](https://github.com/soumyajit-manna/Gamingverse) | An immersive gaming showcase with interactive motion and product visuals |
-  | [Spylt-inspired](https://github.com/soumyajit-manna/Spylt-inspired) | An animated retail/product-site concept |
-  | [Portfolio](https://github.com/soumyajit-manna/Portfolio) | A responsive personal portfolio |
-  | [FlashMeet](https://github.com/soumyajit-manna/FlashMeet) | A JavaScript project |
-  | [Weather-Widget-App](https://github.com/soumyajit-manna/Weather-Widget-App) | A weather widget app |
-  | [Wanderlust-Project](https://github.com/soumyajit-manna/Wanderlust-Project) | A travel-themed project |
-  | [Spotify-Clone](https://github.com/soumyajit-manna/Spotify-Clone) | An early HTML and CSS project |
-  | [Simon-Says-Game](https://github.com/soumyajit-manna/Simon-Says-Game) | A JavaScript memory game |
-  | [Restaurant-Landing-Page](https://github.com/soumyajit-manna/Restaurant-Landing-Page) | A restaurant landing page |
-  | [Building-Todo-with-DOM](https://github.com/soumyajit-manna/Building-Todo-with-DOM) | A todo app built with the DOM |
-  | [Quiz-game-using-C-programming-language-](https://github.com/soumyajit-manna/Quiz-game-using-C-programming-language-) | A mini quiz game in C |
+| Project                                                                                                               | What it is                                                               |
+| --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [Gamingverse](https://github.com/soumyajit-manna/Gamingverse)                                                         | An immersive gaming showcase with interactive motion and product visuals |
+| [Spylt-inspired](https://github.com/soumyajit-manna/Spylt-inspired)                                                   | An animated retail/product-site concept                                  |
+| [Portfolio](https://github.com/soumyajit-manna/Portfolio)                                                             | A responsive personal portfolio                                          |
+| [FlashMeet](https://github.com/soumyajit-manna/FlashMeet)                                                             | A JavaScript project                                                     |
+| [Weather-Widget-App](https://github.com/soumyajit-manna/Weather-Widget-App)                                           | A weather widget app                                                     |
+| [Wanderlust-Project](https://github.com/soumyajit-manna/Wanderlust-Project)                                           | A travel-themed project                                                  |
+| [Spotify-Clone](https://github.com/soumyajit-manna/Spotify-Clone)                                                     | An early HTML and CSS project                                            |
+| [Simon-Says-Game](https://github.com/soumyajit-manna/Simon-Says-Game)                                                 | A JavaScript memory game                                                 |
+| [Restaurant-Landing-Page](https://github.com/soumyajit-manna/Restaurant-Landing-Page)                                 | A restaurant landing page                                                |
+| [Building-Todo-with-DOM](https://github.com/soumyajit-manna/Building-Todo-with-DOM)                                   | A todo app built with the DOM                                            |
+| [Quiz-game-using-C-programming-language-](https://github.com/soumyajit-manna/Quiz-game-using-C-programming-language-) | A mini quiz game in C                                                    |
 
 </details>
 
