@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1A"/>
+      <stop offset=".55" stop-color="#11182B"/>
+      <stop offset="1" stop-color="#101226"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="57" y1="0" x2="652" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56F0C2"/>
+      <stop offset="1" stop-color="#73B7FF"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="1040" y1="27" x2="1163" y2="289" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#635BFF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#12D6B5" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#90A4C8" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="blur" x="836" y="-120" width="512" height="560" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1092" cy="142" rx="155" ry="115" fill="url(#glow)" filter="url(#blur)"/>
+  <rect x="24" y="24" width="1152" height="292" rx="20" stroke="#B8C6E1" stroke-opacity=".14" stroke-width="1.5"/>
+
+  <text x="64" y="77" fill="#75EBD0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">DEVELOPER PROFILE  /  2026</text>
+  <text x="60" y="151" fill="#F4F7FF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Soumyajit Manna</text>
+  <rect x="64" y="178" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="64" y="214" fill="#DCE6F8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600">Full-stack developer</text>
+  <text x="64" y="244" fill="#9EACC5" font-family="Arial, Helvetica, sans-serif" font-size="15">I turn ideas into thoughtful, end-to-end web experiences.</text>
+  <text x="64" y="288" fill="#73B7FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.2">REACT  ·  NODE.JS  ·  EXPRESS  ·  MONGODB</text>
+
+  <rect x="743" y="61" width="389" height="218" rx="15" fill="#0B1020" fill-opacity=".92" stroke="#91A5C8" stroke-opacity=".25"/>
+  <path d="M743 105H1132" stroke="#91A5C8" stroke-opacity=".2"/>
+  <circle cx="769" cy="84" r="5" fill="#FF7185"/>
+  <circle cx="788" cy="84" r="5" fill="#FFD166"/>
+  <circle cx="807" cy="84" r="5" fill="#56F0C2"/>
+  <text x="835" y="88" fill="#8291AD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">soumyajit.js</text>
+  <text x="772" y="140" fill="#8C9BB8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">const</text>
+  <text x="819" y="140" fill="#8BE9FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">developer</text>
+  <text x="908" y="140" fill="#C5D0E5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">= {</text>
+  <text x="792" y="171" fill="#C792EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">builds:</text>
+  <text x="858" y="171" fill="#A6E3A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"full-stack products"</text>
+  <text x="792" y="201" fill="#C792EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">loves:</text>
+  <text x="850" y="201" fill="#A6E3A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"clean UI + solid APIs"</text>
+  <text x="772" y="231" fill="#C5D0E5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">};</text>
+  <text x="772" y="259" fill="#56F0C2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">✓ ready to build something useful</text>
+</svg>
