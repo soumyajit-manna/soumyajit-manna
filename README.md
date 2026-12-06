@@ -134,47 +134,52 @@ Keep refining.</code></pre>
 
 <sub>03 / A FEW THINGS I'VE BUILT</sub>
 
-<table>
+<div align="center">
+  <img src="https://img.shields.io/badge/FOOD_TECH-FFB45F?style=flat-square&labelColor=241124" alt="Food tech" />
+  <img src="https://img.shields.io/badge/COMMERCE-F4A8CD?style=flat-square&labelColor=18142E" alt="Commerce" />
+  <img src="https://img.shields.io/badge/HEALTH_TECH-69F0D0?style=flat-square&labelColor=071B2D" alt="Health tech" />
+  <img src="https://img.shields.io/badge/BUSINESS_WEB-83C9FF?style=flat-square&labelColor=0A1426" alt="Business web" />
+</div>
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub>01 &nbsp; / &nbsp; FOOD + FULL STACK</sub>
-      <h3>🍽️ <a href="https://github.com/soumyajit-manna/Plateful">Plateful</a></h3>
-      <p>Food ordering, admin operations and an Express API come together in one MongoDB-backed monorepo.</p>
-      <a href="https://plateful-food.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Plateful">SOURCE ↗</a>
+      <a href="https://github.com/soumyajit-manna/Plateful"><img src="./assets/project-plateful.svg" alt="Plateful — food ordering and full-stack platform" width="100%" /></a>
+      <div align="center">
+        <sub>01 / FOOD TECH · FULL STACK</sub>
+        <h3><a href="https://github.com/soumyajit-manna/Plateful">Plateful ↗</a></h3>
+        <p>Food ordering, admin operations and an Express API in one MongoDB-backed monorepo.</p>
+        <a href="https://plateful-food.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Plateful">SOURCE ↗</a>
+      </div>
     </td>
     <td width="50%" valign="top">
-      <sub>02 &nbsp; / &nbsp; HEALTH TECH</sub>
-      <h3>🩺 <a href="https://github.com/soumyajit-manna/PulseHub">PulseHub</a></h3>
-      <p>A doctor appointment platform built around patient bookings and dedicated doctor/admin workflows.</p>
-      <a href="https://github.com/soumyajit-manna/PulseHub">EXPLORE SOURCE ↗</a>
+      <a href="https://github.com/soumyajit-manna/Forever"><img src="./assets/project-forever.svg" alt="Forever — fashion e-commerce project" width="100%" /></a>
+      <div align="center">
+        <sub>02 / COMMERCE · FULL STACK</sub>
+        <h3><a href="https://github.com/soumyajit-manna/Forever">Forever ↗</a></h3>
+        <p>A fashion storefront, store-admin experience and shared REST API.</p>
+        <a href="https://github.com/soumyajit-manna/Forever">SOURCE ↗</a>
+      </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 &nbsp; / &nbsp; COMMERCE</sub>
-      <h3>🛍️ <a href="https://github.com/soumyajit-manna/Forever">Forever</a></h3>
-      <p>A fashion storefront, store-admin experience and shared REST API, designed as a full-stack project.</p>
-      <a href="https://github.com/soumyajit-manna/Forever">EXPLORE SOURCE ↗</a>
+      <a href="https://github.com/soumyajit-manna/PulseHub"><img src="./assets/project-pulsehub.svg" alt="PulseHub — doctor appointment platform" width="100%" /></a>
+      <div align="center">
+        <sub>03 / HEALTH TECH · APPOINTMENTS</sub>
+        <h3><a href="https://github.com/soumyajit-manna/PulseHub">PulseHub ↗</a></h3>
+        <p>A doctor appointment platform for patients, doctors and administrators.</p>
+        <a href="https://github.com/soumyajit-manna/PulseHub">SOURCE ↗</a>
+      </div>
     </td>
     <td width="50%" valign="top">
-      <sub>04 &nbsp; / &nbsp; INTERACTION + MOTION</sub>
-      <h3>🎮 <a href="https://github.com/soumyajit-manna/Gamingverse">Gamingverse</a></h3>
-      <p>A cinematic gaming showcase with a reactive product grid, scroll-triggered transitions and 3D-style visuals.</p>
-      <a href="https://gamingverse-frontend.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Gamingverse">SOURCE ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>05 &nbsp; / &nbsp; CREATIVE FRONTEND</sub>
-      <h3>🥤 <a href="https://github.com/soumyajit-manna/Spylt-inspired">Spylt-inspired</a></h3>
-      <p>A product-site concept using bold art direction, animation and interactive retail patterns.</p>
-      <a href="https://spylt-inspired.vercel.app">LIVE DEMO ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Spylt-inspired">SOURCE ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <sub>06 &nbsp; / &nbsp; PERSONAL BRAND</sub>
-      <h3>🌐 <a href="https://github.com/soumyajit-manna/Portfolio">Portfolio</a></h3>
-      <p>A responsive home for selected projects, skills, education and ways to get in touch.</p>
-      <a href="https://portfolio-website-omega-drab.vercel.app">LIVE SITE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/soumyajit-manna/Portfolio">SOURCE ↗</a>
+      <a href="https://github.com/soumyajit-manna/Tech-and-Kit"><img src="./assets/project-tech-and-kit.svg" alt="Tech and Kit — electronics and LED signage business website" width="100%" /></a>
+      <div align="center">
+        <sub>04 / BUSINESS WEB · ELECTRONICS</sub>
+        <h3><a href="https://github.com/soumyajit-manna/Tech-and-Kit">Tech &amp; Kit ↗</a></h3>
+        <p>A responsive business website for electronics components and custom LED signage.</p>
+        <a href="https://github.com/soumyajit-manna/Tech-and-Kit">SOURCE ↗</a>
+      </div>
     </td>
   </tr>
 </table>
@@ -184,13 +189,15 @@ Keep refining.</code></pre>
 <sub>04 / SMALLER BUILDS + EARLIER EXPERIMENTS</sub>
 
 <details>
-  <summary><strong>Open the archive — 9 more public projects</strong></summary>
+  <summary><strong>Open the archive — 11 more public projects</strong></summary>
 
   <br />
 
   | Project | What it is |
   | --- | --- |
-  | [Tech-and-Kit](https://github.com/soumyajit-manna/Tech-and-Kit) | A responsive business website for an electronics and LED signage shop |
+  | [Gamingverse](https://github.com/soumyajit-manna/Gamingverse) | An immersive gaming showcase with interactive motion and product visuals |
+  | [Spylt-inspired](https://github.com/soumyajit-manna/Spylt-inspired) | An animated retail/product-site concept |
+  | [Portfolio](https://github.com/soumyajit-manna/Portfolio) | A responsive personal portfolio |
   | [FlashMeet](https://github.com/soumyajit-manna/FlashMeet) | A JavaScript project |
   | [Weather-Widget-App](https://github.com/soumyajit-manna/Weather-Widget-App) | A weather widget app |
   | [Wanderlust-Project](https://github.com/soumyajit-manna/Wanderlust-Project) | A travel-themed project |
