@@ -218,19 +218,10 @@ Keep refining.</code></pre>
   <br />
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajit-manna&amp;theme=radical" alt="Total stars, commits, pull requests, issues and repositories contributed to" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=soumyajit-manna&amp;theme=radical" alt="Languages ranked by commit activity" width="100%" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=soumyajit-manna&amp;theme=radical&amp;hide_total_contributions=true&amp;hide_border=true" alt="Current and longest GitHub contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajit-manna&amp;theme=radical" alt="Total stars, commits, pull requests, issues and repositories contributed to" width="340" height="200" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=soumyajit-manna&amp;theme=radical" alt="Languages ranked by commit activity" width="340" height="200" />
+  <img src="https://streak-stats.demolab.com?user=soumyajit-manna&amp;theme=radical&amp;hide_total_contributions=true&amp;hide_border=true&amp;card_width=340&amp;card_height=200" alt="Current and longest GitHub contribution streak" width="340" height="200" />
 </div>
 
 ## Find me
